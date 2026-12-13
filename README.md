@@ -130,21 +130,12 @@ Open the local URL displayed in your terminal.
 
 The project also uses Python and FastAPI. Backend dependencies and startup commands should be followed according to the backend configuration in the repository.
 
-## 🔗 View the Application
-
-**Google AI Studio:**
-
-[Open DyslexiaDetect AI Application](https://ai.studio/apps/029250e9-572a-4bba-ac0f-b9b66aa1141e)
 
 **GitHub Repository:**
 
 [View Source Code on GitHub](https://github.com/vksona814-cmd/DyslexiaDetect-AI-Smart-Screening-and-Personlized-Learning-support)
 
-## 📸 Application Screenshots
 
-Screenshots of the application can be added here to demonstrate the user interface, dashboards, screening activities and reports.
-
-\<!-- Add your actual screenshots here -->
 
 ## 🔮 Future Enhancements
 
@@ -167,8 +158,4 @@ Adichunchanagiri Institute of Technology (AIT)
 
 Chikkamagaluru, Karnataka, India
 
----
 
-\<p align="center">
-&#x20; \<b>Made with ❤️ for smarter and more inclusive learning.\</b>
-\</p>
