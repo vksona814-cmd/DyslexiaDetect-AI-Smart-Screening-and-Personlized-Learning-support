@@ -1,0 +1,6 @@
+{
+  "name": "Dyslexia Detect AI – Smart Screening and Learning Support",
+  "description": "A child-friendly, gamified educational dyslexia screening and personalized learning support platform for children aged 5–12, parents, and teachers.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
